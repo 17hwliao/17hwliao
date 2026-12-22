@@ -3,16 +3,16 @@
   <defs>
     <clipPath id="clip"><rect width="900" height="120" rx="14"/></clipPath>
     <linearGradient id="ink" x2="0" y2="1">
-      <stop stop-color="#d62839" stop-opacity=".29"/>
-      <stop offset=".75" stop-color="#d62839" stop-opacity=".1"/>
+      <stop stop-color="#334155" stop-opacity=".29"/>
+      <stop offset=".75" stop-color="#334155" stop-opacity=".1"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="edge">
-      <stop stop-color="#d62839"/>
-      <stop offset=".2" stop-color="#ed5261"/>
-      <stop offset=".52" stop-color="#d62839" stop-opacity=".24"/>
-      <stop offset=".8" stop-color="#ed5261"/>
-      <stop offset="1" stop-color="#d62839"/>
+      <stop stop-color="#334155"/>
+      <stop offset=".2" stop-color="#64748b"/>
+      <stop offset=".52" stop-color="#334155" stop-opacity=".24"/>
+      <stop offset=".8" stop-color="#64748b"/>
+      <stop offset="1" stop-color="#334155"/>
     </linearGradient>
     <path id="a" d="M-40 -98C130 -134 201 -7 407 -24S683 -1 763 -44S872 -99 940 -66V30H-40Z"/>
     <path id="b" d="M-40 -49C96 -22 96 -109 229 -65S434 -13 603 -39S810 -105 940 -103V30H-40Z"/>

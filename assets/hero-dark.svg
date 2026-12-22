@@ -10,16 +10,16 @@
       <stop offset="1" stop-color="#080b11" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ink" x2="0" y2="1">
-      <stop stop-color="#e63946" stop-opacity=".58"/>
-      <stop offset=".75" stop-color="#e63946" stop-opacity=".1"/>
+      <stop stop-color="#94a3b8" stop-opacity=".58"/>
+      <stop offset=".75" stop-color="#94a3b8" stop-opacity=".1"/>
       <stop offset="1" stop-color="#080b11" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="edge">
-      <stop stop-color="#e63946"/>
-      <stop offset=".2" stop-color="#ff6b6b"/>
-      <stop offset=".52" stop-color="#e63946" stop-opacity=".24"/>
-      <stop offset=".8" stop-color="#ff6b6b"/>
-      <stop offset="1" stop-color="#e63946"/>
+      <stop stop-color="#94a3b8"/>
+      <stop offset=".2" stop-color="#e2e8f0"/>
+      <stop offset=".52" stop-color="#94a3b8" stop-opacity=".24"/>
+      <stop offset=".8" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#94a3b8"/>
     </linearGradient>
     <path id="a" d="M-40 -98C130 -134 201 -7 407 -24S683 -1 763 -44S872 -99 940 -66V30H-40Z"/>
     <path id="b" d="M-40 -49C96 -22 96 -109 229 -65S434 -13 603 -39S810 -105 940 -103V30H-40Z"/>
@@ -50,13 +50,13 @@
     </g>
   </g>
   <g text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
-    <path d="M24 37V24H53M847 24H876V37" fill="none" stroke="#e63946" stroke-width="2"/>
+    <path d="M24 37V24H53M847 24H876V37" fill="none" stroke="#94a3b8" stroke-width="2"/>
     <path d="M65 24h3m6 0h3m746 0h3m6 0h3" stroke="#c0cbd6" stroke-width="2"/>
     <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" fill="#c0cbd6" font-size="14" letter-spacing="2">
       <text x="450" y="43">GO · AI AGENTS · FULL-STACK · CHENGDU</text>
     </g>
     <text x="448" y="112" font-size="66" font-weight="700" letter-spacing="-2" fill="#f0f6fc">17hwliao</text>
-    <path fill="#e63946" d="M596 103h11v10h-11z"/>
+    <path fill="#94a3b8" d="M596 103h11v10h-11z"/>
     <text x="450" y="149" font-size="20" fill="#c0cbd6">Perhaps it doesn't need to be too complicated.</text>
   </g>
   <rect x=".5" y=".5" width="899" height="219" rx="14" stroke="#30363d" fill="none"/>

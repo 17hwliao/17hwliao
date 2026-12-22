@@ -6,13 +6,13 @@
       <path d="M0 32V0H32" fill="none" stroke="#647789" stroke-opacity=".09"/>
     </pattern>
     <linearGradient id="scan" x2="0" y2="1">
-      <stop offset="0" stop-color="#d62839" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#d62839" stop-opacity=".09"/>
-      <stop offset="1" stop-color="#d62839" stop-opacity="0"/>
+      <stop offset="0" stop-color="#334155" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#334155" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#334155" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="barGrad" x2="0" y2="1">
-      <stop offset="0" stop-color="#d62839"/>
-      <stop offset="1" stop-color="#ed5261" stop-opacity=".25"/>
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#64748b" stop-opacity=".25"/>
     </linearGradient>
   </defs>
   <style>
@@ -31,24 +31,24 @@
     <!-- Terminal titlebar -->
     <rect width="900" height="36" fill="#f6f8fa"/>
     <line x1="0" y1="36.5" x2="900" y2="36.5" stroke="#d0d7de"/>
-    <circle cx="22" cy="18" r="5.5" fill="#d62839"/>
+    <circle cx="22" cy="18" r="5.5" fill="#334155"/>
     <circle cx="40" cy="18" r="5.5" fill="#d0d7de"/>
     <circle cx="58" cy="18" r="5.5" fill="#d0d7de"/>
     <text x="80" y="22" class="mono" font-size="12.5" fill="#57606a">17hwliao@chengdu — profile.sh</text>
 
     <!-- Live status beacon -->
     <g transform="translate(804 18)">
-      <circle class="anim" cx="0" cy="0" r="4" fill="none" stroke="#d62839" stroke-width="1.2">
+      <circle class="anim" cx="0" cy="0" r="4" fill="none" stroke="#334155" stroke-width="1.2">
         <animate attributeName="r" values="4;10" dur="2.4s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values=".8;0" dur="2.4s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="0" cy="0" r="3.5" fill="#d62839"/>
+      <circle cx="0" cy="0" r="3.5" fill="#334155"/>
       <text x="12" y="4" class="mono" font-size="11.5" fill="#414b56" letter-spacing="1">ONLINE</text>
     </g>
 
     <!-- Left column: terminal lines -->
     <g class="mono" font-size="14">
-      <text x="28" y="68" fill="#d62839">$</text>
+      <text x="28" y="68" fill="#334155">$</text>
       <text x="46" y="68" fill="#1f2328">whoami --verbose</text>
 
       <text x="46" y="102" fill="#57606a">handle   :</text>
@@ -61,14 +61,14 @@
       <text x="148" y="154" fill="#1f2328">Chengdu, Sichuan, China</text>
 
       <text x="46" y="180" fill="#57606a">team     :</text>
-      <text x="148" y="180" fill="#d62839">github.com/lec-org</text>
+      <text x="148" y="180" fill="#334155">github.com/lec-org</text>
 
       <text x="46" y="206" fill="#57606a">motto    :</text>
       <text x="148" y="206" fill="#414b56">"Perhaps it doesn't need to be too complicated."</text>
 
       <!-- Blinking prompt -->
-      <text x="28" y="232" fill="#d62839">$</text>
-      <rect x="46" y="220" width="9" height="15" rx="1.5" fill="#d62839">
+      <text x="28" y="232" fill="#334155">$</text>
+      <rect x="46" y="220" width="9" height="15" rx="1.5" fill="#334155">
         <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.49;.5;1" dur="1.1s" repeatCount="indefinite"/>
       </rect>
     </g>

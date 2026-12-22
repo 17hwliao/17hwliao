@@ -2,21 +2,21 @@
   <title id="title">Section divider</title>
   <defs>
     <linearGradient id="fade">
-      <stop stop-color="#d62839" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#d62839" stop-opacity=".7"/>
-      <stop offset="1" stop-color="#d62839" stop-opacity="0"/>
+      <stop stop-color="#334155" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#334155" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#334155" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
     @media (prefers-reduced-motion:reduce) { .pulse { display:none } }
   </style>
   <path stroke="url(#fade)" d="M0 10.5H431M469 10.5H900" fill="none"/>
-  <path fill="#d62839" d="M445 10l5-5 5 5-5 5z">
+  <path fill="#334155" d="M445 10l5-5 5 5-5 5z">
     <animate attributeName="opacity" values="1;.45;1" dur="3.6s" repeatCount="indefinite"/>
   </path>
-  <circle class="pulse" cx="450" cy="10" r="5" fill="none" stroke="#ed5261" stroke-width="1">
+  <circle class="pulse" cx="450" cy="10" r="5" fill="none" stroke="#64748b" stroke-width="1">
     <animate attributeName="r" values="5;10" dur="3.6s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values=".6;0" dur="3.6s" repeatCount="indefinite"/>
   </circle>
-  <path fill="#d62839" opacity=".7" d="M433 10l2-2 2 2-2 2zM463 10l2-2 2 2-2 2z"/>
+  <path fill="#334155" opacity=".7" d="M433 10l2-2 2 2-2 2zM463 10l2-2 2 2-2 2z"/>
 </svg>

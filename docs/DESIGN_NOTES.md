@@ -15,7 +15,7 @@
 | **顶部动态波浪 Hero** | `assets/hero-dark.svg` / `assets/hero-light.svg` | 工程坐标网格 + 双层 14s/18s 柔和波浪流动 + 品牌主标与座右铭 |
 | **Go Gopher 科技横幅** | `assets/go-header.png` | 沿用源仓库 `BEPb/BEPb`（MIT 许可）的 `2000x400` 经典 Go Gopher + Docker/K8s/Kafka/Redis/MySQL/Git 星空电路板全景横幅，本地化托管避免外链失效 |
 | **动态终端名片卡** | `assets/terminal-dark.svg` / `assets/terminal-light.svg` | 极微扫描光带 + 呼吸在线信标 + 闪烁光标 + 右侧 8 柱律动均衡器，填补“关于我”视觉空缺 |
-| **脉冲菱形分段线** | `assets/divider-dark.svg` / `assets/divider-light.svg` | 渐隐红线 + 中心菱形 3.6s 呼吸扩散波纹 |
+| **脉冲菱形分段线** | `assets/divider-dark.svg` / `assets/divider-light.svg` | 渐隐银灰/深灰细线 + 中心菱形 3.6s 呼吸扩散波纹 |
 | **底部动态波浪收尾** | `assets/footer-dark.svg` / `assets/footer-light.svg` | 修复 `BEPb/BEPb` 原版 `Bottom_down.svg` 的 `position:fixed` / `110vw` / `<xfeBlend>` / 暗色隐身缺陷，形成首尾呼应 |
 
 ---
@@ -23,10 +23,10 @@
 ## 2. 外部动态可视化与避坑清单
 
 - **已保留并实测通过（HTTP 200 & 正文无报错）**：
-  - `readme-typing-svg.demolab.com`（从原版 5 条彩虹收敛为 1 条品牌红打字机）
+  - `readme-typing-svg.demolab.com`（从原版 5 条彩虹收敛为 1 条极简黑白灰打字机（暗 `#CBD5E1` / 亮 `#334155`））
   - 现有 `17hwliao/17hwliao/output` 分支双主题贪吃蛇贡献动画 SVG
-  - `github-readme-stats.vercel.app`（Stats + Top Langs 黑红双主题定制；已移除触发上游故障的 `include_all_commits=true`）
-  - `github-readme-streak-stats.herokuapp.com`（连续提交黑红双主题定制）
+  - `github-readme-stats.vercel.app`（Stats + Top Langs 极简黑白灰双主题定制（暗 `#080b11` + `#94a3b8`/`#e2e8f0`，亮 `#ffffff` + `#334155`/`#64748b`）；已移除触发上游故障的 `include_all_commits=true`）
+  - `github-readme-streak-stats.herokuapp.com`（连续提交极简黑白灰双主题定制（暗 `#080b11` + `#94a3b8`/`#e2e8f0`，亮 `#ffffff` + `#334155`/`#64748b`））
   - `skillicons.dev`（24 枚图标双行深浅自适应）
   - `img.shields.io` 与 `visitor-badge.laobi.icu`
 - **已剔除的失效或冗余元素**：

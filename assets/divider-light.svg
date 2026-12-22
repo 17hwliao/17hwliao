@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 20" width="900" height="20" role="img" aria-labelledby="title">
   <title id="title">Section divider</title>
   <defs>
-    <linearGradient id="fade">
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0">
       <stop stop-color="#334155" stop-opacity="0"/>
       <stop offset=".5" stop-color="#334155" stop-opacity=".7"/>
       <stop offset="1" stop-color="#334155" stop-opacity="0"/>

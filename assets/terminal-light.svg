@@ -115,7 +115,7 @@
         </rect>
       </g>
 
-      <text x="16" y="144" class="mono" font-size="10.5" fill="#57606a">KEEP IT SIMPLE · KEEP BUILDING</text>
+      <text x="91" y="144" text-anchor="middle" class="mono" font-size="9.2" fill="#57606a">KEEP IT SIMPLE · KEEP BUILDING</text>
     </g>
   </g>
   <rect x=".5" y=".5" width="899" height="249" rx="14" stroke="#d0d7de" fill="none"/>

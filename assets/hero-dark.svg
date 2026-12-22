@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-labelledby="title">
+  <title id="title">17hwliao · Perhaps it doesn't need to be too complicated.</title>
+  <defs>
+    <clipPath id="clip"><rect width="900" height="220" rx="14"/></clipPath>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 36V0H36" fill="none" stroke="#a4bbcf" stroke-opacity=".15"/>
+    </pattern>
+    <radialGradient id="clear">
+      <stop offset=".35" stop-color="#080b11"/>
+      <stop offset="1" stop-color="#080b11" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#e63946" stop-opacity=".58"/>
+      <stop offset=".75" stop-color="#e63946" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#080b11" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#e63946"/>
+      <stop offset=".2" stop-color="#ff6b6b"/>
+      <stop offset=".52" stop-color="#e63946" stop-opacity=".24"/>
+      <stop offset=".8" stop-color="#ff6b6b"/>
+      <stop offset="1" stop-color="#e63946"/>
+    </linearGradient>
+    <path id="a" d="M-40 -98C130 -134 201 -7 407 -24S683 -1 763 -44S872 -99 940 -66V30H-40Z"/>
+    <path id="b" d="M-40 -49C96 -22 96 -109 229 -65S434 -13 603 -39S810 -105 940 -103V30H-40Z"/>
+  </defs>
+  <style>
+    .still { display:none }
+    @media (prefers-reduced-motion:reduce) { .flow { display:none } .still { display:inline } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="220" fill="#080b11"/>
+    <rect width="900" height="220" fill="url(#grid)"/>
+    <rect width="900" height="220" fill="url(#clear)"/>
+    <g transform="translate(0 220) scale(1 1)" fill="url(#ink)" stroke="url(#edge)">
+      <g class="flow">
+        <g opacity=".74">
+          <animateTransform attributeName="transform" type="translate" values="-20 0;20 10;-20 0" dur="18s" repeatCount="indefinite" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+          <use href="#b"/>
+          <use href="#b" y="7" fill="none" opacity=".5"/>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="26 7;-26 0;26 7" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+          <use href="#a" stroke-width="1.6"/>
+          <use href="#a" y="6" fill="none" opacity=".55"/>
+          <use href="#a" y="12" fill="none" opacity=".28"/>
+        </g>
+      </g>
+      <g class="still"><use href="#a"/><use href="#b"/></g>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <path d="M24 37V24H53M847 24H876V37" fill="none" stroke="#e63946" stroke-width="2"/>
+    <path d="M65 24h3m6 0h3m746 0h3m6 0h3" stroke="#c0cbd6" stroke-width="2"/>
+    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" fill="#c0cbd6" font-size="14" letter-spacing="2">
+      <text x="450" y="43">GO · AI AGENTS · FULL-STACK · CHENGDU</text>
+    </g>
+    <text x="448" y="112" font-size="66" font-weight="700" letter-spacing="-2" fill="#f0f6fc">17hwliao</text>
+    <path fill="#e63946" d="M596 103h11v10h-11z"/>
+    <text x="450" y="149" font-size="20" fill="#c0cbd6">Perhaps it doesn't need to be too complicated.</text>
+  </g>
+  <rect x=".5" y=".5" width="899" height="219" rx="14" stroke="#30363d" fill="none"/>
+</svg>

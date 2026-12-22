@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-labelledby="title">
+  <title id="title">Thanks for visiting · Perhaps it doesn't need to be too complicated.</title>
+  <defs>
+    <clipPath id="clip"><rect width="900" height="120" rx="14"/></clipPath>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#e63946" stop-opacity=".58"/>
+      <stop offset=".75" stop-color="#e63946" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#080b11" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#e63946"/>
+      <stop offset=".2" stop-color="#ff6b6b"/>
+      <stop offset=".52" stop-color="#e63946" stop-opacity=".24"/>
+      <stop offset=".8" stop-color="#ff6b6b"/>
+      <stop offset="1" stop-color="#e63946"/>
+    </linearGradient>
+    <path id="a" d="M-40 -98C130 -134 201 -7 407 -24S683 -1 763 -44S872 -99 940 -66V30H-40Z"/>
+    <path id="b" d="M-40 -49C96 -22 96 -109 229 -65S434 -13 603 -39S810 -105 940 -103V30H-40Z"/>
+  </defs>
+  <style>
+    .still { display:none }
+    @media (prefers-reduced-motion:reduce) { .flow { display:none } .still { display:inline } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="120" fill="#080b11"/>
+    <g transform="translate(0 120) scale(1 .72)" fill="url(#ink)" stroke="url(#edge)">
+      <g class="flow">
+        <g opacity=".74">
+          <animateTransform attributeName="transform" type="translate" values="-20 0;20 10;-20 0" dur="18s" repeatCount="indefinite" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+          <use href="#b"/>
+          <use href="#b" y="7" fill="none" opacity=".5"/>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="26 7;-26 0;26 7" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+          <use href="#a" stroke-width="1.6"/>
+          <use href="#a" y="6" fill="none" opacity=".55"/>
+          <use href="#a" y="12" fill="none" opacity=".28"/>
+        </g>
+      </g>
+      <g class="still"><use href="#a"/><use href="#b"/></g>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="450" y="35" font-weight="600" font-size="22" fill="#f0f6fc">Thanks for visiting</text>
+    <text x="450" y="62" font-size="17" fill="#c0cbd6">Perhaps it doesn't need to be too complicated.</text>
+  </g>
+  <rect x=".5" y=".5" width="899" height="119" rx="14" stroke="#30363d" fill="none"/>
+</svg>

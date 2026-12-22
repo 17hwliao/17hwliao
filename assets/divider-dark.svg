@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 20" width="900" height="20" role="img" aria-labelledby="title">
+  <title id="title">Section divider</title>
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#e63946" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#e63946" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#e63946" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:reduce) { .pulse { display:none } }
+  </style>
+  <path stroke="url(#fade)" d="M0 10.5H431M469 10.5H900" fill="none"/>
+  <path fill="#e63946" d="M445 10l5-5 5 5-5 5z">
+    <animate attributeName="opacity" values="1;.45;1" dur="3.6s" repeatCount="indefinite"/>
+  </path>
+  <circle class="pulse" cx="450" cy="10" r="5" fill="none" stroke="#ff6b6b" stroke-width="1">
+    <animate attributeName="r" values="5;10" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".65;0" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <path fill="#e63946" opacity=".7" d="M433 10l2-2 2 2-2 2zM463 10l2-2 2 2-2 2z"/>
+</svg>

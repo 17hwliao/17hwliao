@@ -1,0 +1,60 @@
+name: Generate GitHub Metrics (Optional)
+
+# This workflow is configured for manual dispatch by default so it does not
+# fail on schedule before a personal access token (METRICS_TOKEN) is configured
+# in Repository Settings -> Secrets and variables -> Actions.
+#
+# To enable daily scheduled updates after adding METRICS_TOKEN:
+#   1. Uncomment the `schedule:` block below.
+#   2. Run the workflow once manually to generate `github-metrics.svg`.
+#   3. Optionally embed `github-metrics.svg` in `README.md`.
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 19 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-metrics-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Validate METRICS_TOKEN secret
+        env:
+          HAS_METRICS_TOKEN: ${{ secrets.METRICS_TOKEN != '' }}
+        run: |
+          if [ "$HAS_METRICS_TOKEN" != "true" ]; then
+            echo "::error::METRICS_TOKEN secret is not configured. Add a PAT in repository secrets before running this workflow."
+            exit 1
+          fi
+
+      - name: Generate github-metrics.svg
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Shanghai
+          config_output: svg
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: no
+          plugin_habits: yes
+          plugin_habits_from: 100
+          plugin_habits_charts: yes
+          plugin_habits_facts: yes
+          committer_branch: main
+          committer_message: "chore(profile): update github-metrics.svg"

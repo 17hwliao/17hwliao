@@ -106,14 +106,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=17hwliao&amp;show_icons=true&amp;count_private=true&amp;bg_color=080b11&amp;title_color=f0f6fc&amp;icon_color=94a3b8&amp;text_color=e6edf3&amp;border_color=30363d&amp;border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=17hwliao&amp;show_icons=true&amp;count_private=true&amp;bg_color=ffffff&amp;title_color=1f2328&amp;icon_color=475569&amp;text_color=1f2328&amp;border_color=d0d7de&amp;border_radius=10" />
-    <img alt="17hwliao GitHub Stats" height="175" src="https://github-readme-stats.vercel.app/api?username=17hwliao&amp;show_icons=true&amp;count_private=true&amp;bg_color=ffffff&amp;title_color=1f2328&amp;icon_color=475569&amp;text_color=1f2328&amp;border_color=d0d7de&amp;border_radius=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="17hwliao GitHub Stats" height="175" src="./assets/stats-light.svg" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=17hwliao&amp;layout=compact&amp;langs_count=8&amp;exclude_repo=17hwliao.github.io&amp;bg_color=080b11&amp;title_color=f0f6fc&amp;text_color=e6edf3&amp;border_color=30363d&amp;border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=17hwliao&amp;layout=compact&amp;langs_count=8&amp;exclude_repo=17hwliao.github.io&amp;bg_color=ffffff&amp;title_color=1f2328&amp;text_color=1f2328&amp;border_color=d0d7de&amp;border_radius=10" />
-    <img alt="17hwliao Top Languages" height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=17hwliao&amp;layout=compact&amp;langs_count=8&amp;exclude_repo=17hwliao.github.io&amp;bg_color=ffffff&amp;title_color=1f2328&amp;text_color=1f2328&amp;border_color=d0d7de&amp;border_radius=10" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+    <img alt="17hwliao Top Languages" height="175" src="./assets/top-langs-light.svg" />
   </picture>
 </p>
 

@@ -59,7 +59,7 @@
     <g transform="translate(358, 114)">
       <circle cx="0" cy="0" r="38" fill="none" stroke="#e5e7eb" stroke-width="6.5" />
       <circle cx="0" cy="0" r="38" fill="none" stroke="url(#ring-light)" stroke-width="6.5"
-              stroke-linecap="round" stroke-dasharray="238.76" stroke-dashoffset="104.55"
+              stroke-linecap="round" stroke-dasharray="238.76" stroke-dashoffset="104.91"
               transform="rotate(-90)" />
       <text x="0" y="7" text-anchor="middle" class="rank-text sans" fill="#1f2328">B+</text>
       <text x="0" y="57" text-anchor="middle" class="rank-sub mono" fill="#57606a">TOP 44%</text>

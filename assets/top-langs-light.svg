@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 195" width="440" height="195" role="img" aria-labelledby="title desc">
   <title id="title">Most Used Languages</title>
-  <desc id="desc">JavaScript 28.2%, Go 28.2%, TypeScript 18.9%, Java 7.5%, Python 6.4%, CSS 6.0%, Kotlin 3.5%, HTML 1.2%</desc>
+  <desc id="desc">JavaScript 28.7%, Go 26.8%, TypeScript 20.0%, Java 7.5%, CSS 6.4%, Python 6.1%, Kotlin 3.3%, HTML 1.2%</desc>
   <defs>
     <clipPath id="clip-light">
       <rect width="440" height="195" rx="10" />
@@ -27,40 +27,40 @@
 
     <rect x="24" y="56" width="392" height="9" rx="4.5" fill="#eaeef2" />
     <g clip-path="url(#bar-clip-light)">
-      <rect x="24.00" y="56.0" width="110.69" height="9.0" fill="#f1e05a" />
-      <rect x="134.69" y="56.0" width="110.47" height="9.0" fill="#00ADD8" />
-      <rect x="245.16" y="56.0" width="74.25" height="9.0" fill="#3178c6" />
-      <rect x="319.42" y="56.0" width="29.48" height="9.0" fill="#b07219" />
-      <rect x="348.89" y="56.0" width="25.08" height="9.0" fill="#3572A5" />
-      <rect x="373.98" y="56.0" width="23.60" height="9.0" fill="#663399" />
-      <rect x="397.58" y="56.0" width="13.79" height="9.0" fill="#A97BFF" />
-      <rect x="411.36" y="56.0" width="4.64" height="9.0" fill="#e34c26" />
+      <rect x="24.00" y="56.0" width="112.55" height="9.0" fill="#f1e05a" />
+      <rect x="136.55" y="56.0" width="105.07" height="9.0" fill="#00ADD8" />
+      <rect x="241.62" y="56.0" width="78.33" height="9.0" fill="#3178c6" />
+      <rect x="319.95" y="56.0" width="29.26" height="9.0" fill="#b07219" />
+      <rect x="349.20" y="56.0" width="25.26" height="9.0" fill="#663399" />
+      <rect x="374.46" y="56.0" width="23.86" height="9.0" fill="#3572A5" />
+      <rect x="398.32" y="56.0" width="13.11" height="9.0" fill="#A97BFF" />
+      <rect x="411.43" y="56.0" width="4.57" height="9.0" fill="#e34c26" />
     </g>
 
     <circle cx="29" cy="88" r="4.5" fill="#f1e05a" />
     <text x="41" y="92" class="lang-name" fill="#1f2328">JavaScript</text>
-    <text x="204" y="92" text-anchor="end" class="lang-pct mono" fill="#57606a">28.24%</text>
+    <text x="204" y="92" text-anchor="end" class="lang-pct mono" fill="#57606a">28.71%</text>
     <circle cx="233" cy="88" r="4.5" fill="#00ADD8" />
     <text x="245" y="92" class="lang-name" fill="#1f2328">Go</text>
-    <text x="416" y="92" text-anchor="end" class="lang-pct mono" fill="#57606a">28.18%</text>
+    <text x="416" y="92" text-anchor="end" class="lang-pct mono" fill="#57606a">26.80%</text>
     <circle cx="29" cy="114" r="4.5" fill="#3178c6" />
     <text x="41" y="118" class="lang-name" fill="#1f2328">TypeScript</text>
-    <text x="204" y="118" text-anchor="end" class="lang-pct mono" fill="#57606a">18.94%</text>
+    <text x="204" y="118" text-anchor="end" class="lang-pct mono" fill="#57606a">19.98%</text>
     <circle cx="233" cy="114" r="4.5" fill="#b07219" />
     <text x="245" y="118" class="lang-name" fill="#1f2328">Java</text>
-    <text x="416" y="118" text-anchor="end" class="lang-pct mono" fill="#57606a">7.52%</text>
-    <circle cx="29" cy="140" r="4.5" fill="#3572A5" />
-    <text x="41" y="144" class="lang-name" fill="#1f2328">Python</text>
-    <text x="204" y="144" text-anchor="end" class="lang-pct mono" fill="#57606a">6.40%</text>
-    <circle cx="233" cy="140" r="4.5" fill="#663399" />
-    <text x="245" y="144" class="lang-name" fill="#1f2328">CSS</text>
-    <text x="416" y="144" text-anchor="end" class="lang-pct mono" fill="#57606a">6.02%</text>
+    <text x="416" y="118" text-anchor="end" class="lang-pct mono" fill="#57606a">7.46%</text>
+    <circle cx="29" cy="140" r="4.5" fill="#663399" />
+    <text x="41" y="144" class="lang-name" fill="#1f2328">CSS</text>
+    <text x="204" y="144" text-anchor="end" class="lang-pct mono" fill="#57606a">6.44%</text>
+    <circle cx="233" cy="140" r="4.5" fill="#3572A5" />
+    <text x="245" y="144" class="lang-name" fill="#1f2328">Python</text>
+    <text x="416" y="144" text-anchor="end" class="lang-pct mono" fill="#57606a">6.09%</text>
     <circle cx="29" cy="166" r="4.5" fill="#A97BFF" />
     <text x="41" y="170" class="lang-name" fill="#1f2328">Kotlin</text>
-    <text x="204" y="170" text-anchor="end" class="lang-pct mono" fill="#57606a">3.52%</text>
+    <text x="204" y="170" text-anchor="end" class="lang-pct mono" fill="#57606a">3.35%</text>
     <circle cx="233" cy="166" r="4.5" fill="#e34c26" />
     <text x="245" y="170" class="lang-name" fill="#1f2328">HTML</text>
-    <text x="416" y="170" text-anchor="end" class="lang-pct mono" fill="#57606a">1.18%</text>
+    <text x="416" y="170" text-anchor="end" class="lang-pct mono" fill="#57606a">1.17%</text>
   </g>
   <rect x="0.5" y="0.5" width="439" height="194" rx="10" fill="none" stroke="#d0d7de" />
 </svg>
